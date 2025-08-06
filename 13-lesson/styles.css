@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+ul {
+    display: flex;
+    gap: 25px;
+    padding: 20px;
+    padding-left: 0;
+    margin-left: 400px;
+}
+ul li a {
+    color: #3d3d3d;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: Arial, Helvetica, sans-serif;
+}
+ul li a:hover {
+    color: rgb(88, 88, 234);
+}
+.logo{
+ margin-left: 680px;
+}
+.big_image{
+    margin-left: 170px;
+}
+.left h1{
+        font-style: 17px;
+    color: rgb(9, 121, 233);
+    font-weight: 300;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 50px;
+
+}
+.left p{
+    font-size: 14px;
+      color: gray;
+      padding-top: 10px;
+}
+.left{
+    width: 700px;
+    height: 400px;
+    margin-left: 170px;
+}
+.right{
+     width: 400px;
+    height: 300px;
+    margin-left: 940px;
+    margin-top: -400px;
+}
+.right h1{
+         font-style: 17px;
+    color: rgb(9, 121, 233);
+    font-weight: 300;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 50px;
+}
+.right p{
+    font-size: 14px;
+      color: gray;
+      padding-top: 10px;
+}
+.right h3{
+    font-size: 14px;
+      color: gray;
+      padding-top: 30px;
+}
+.last_icon{
+    margin-top: 320px;
+    margin-left: 170px;
+}
+.last{
+    margin-left: 990px;
+    margin-top: -100px;
+}
+.last h3{
+     font-size: 14px;
+      color: gray;
+}
+.last h2{
+        font-style: 17px;
+    color: gray;
+    font-weight: 100;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 50px;
+    padding: 10px;
+}
